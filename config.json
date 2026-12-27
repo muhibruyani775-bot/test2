@@ -1,0 +1,9 @@
+{
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+  "search_query": "claude.ai/referral",
+  "check_interval_seconds": 45,
+  "jitter_seconds": 15,
+  "headless": true,
+  "only_send_valid": false
+}
